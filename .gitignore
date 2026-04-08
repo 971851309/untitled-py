@@ -1,0 +1,12 @@
+﻿venv/
+.venv/
+__pycache__/
+*.pyc
+.idea/
+*.zip
+*.rar
+*.7z
+*.exe
+*.dll
+*.pdb
+*.obj
